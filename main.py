@@ -2,13 +2,13 @@ import os
 
 # The Funniest One-Line Excuse Your Umbrella Gave for Vanishing
 # in the Rain.
-# v3, stronger premise: the cheap emergency umbrella bought
-# mid-downpour owes nobody forever. The price tag does the
-# arguing, and "rebound, not a marriage" reframes vanishing as
-# the honest end of a five-dollar arrangement.
+# v4, stronger premise: put the vanishing inside the rain
+# itself. The owner dismisses a downpour as drizzle and plans
+# to run; the umbrella simply obeys first. The twist is the
+# owner's own words coming back, quotable in two seconds.
 LINE = (
-    "You bought me for five dollars at a station kiosk and "
-    "expected forever? I was a rebound, not a marriage."
+    "You stared at a downpour and said, 'It's only drizzle, "
+    "we'll run' — so I took your advice and ran first."
 )
 
 assert 1 <= len(LINE) <= 280
