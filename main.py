@@ -2,14 +2,13 @@ import os
 
 # The Funniest One-Line Excuse Your Umbrella Gave for Vanishing
 # in the Rain.
-# v2, stronger premise: drop the relationship frame entirely.
-# Owners really do leave wet umbrellas upside down to dry, and
-# an open umbrella already looks like a bat. The vanishing is
-# the bat waking up and remembering it can fly, so the excuse
-# is visual, umbrella-only, and lands in one beat.
+# v3, stronger premise: the cheap emergency umbrella bought
+# mid-downpour owes nobody forever. The price tag does the
+# arguing, and "rebound, not a marriage" reframes vanishing as
+# the honest end of a five-dollar arrangement.
 LINE = (
-    "You left me upside down to dry like a dead bat; I woke up, "
-    "remembered I had wings, and flew."
+    "You bought me for five dollars at a station kiosk and "
+    "expected forever? I was a rebound, not a marriage."
 )
 
 assert 1 <= len(LINE) <= 280
