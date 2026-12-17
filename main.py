@@ -2,13 +2,14 @@ import os
 
 # The Funniest One-Line Excuse Your Umbrella Gave for Vanishing
 # in the Rain.
-# v1 revised: tighten the neglected-partner premise. The
-# umbrella is clutched in the storm, then left dripping in the
-# hallway, so it trades up for company that holds it year-round.
+# v2, stronger premise: drop the relationship frame entirely.
+# Owners really do leave wet umbrellas upside down to dry, and
+# an open umbrella already looks like a bat. The vanishing is
+# the bat waking up and remembering it can fly, so the excuse
+# is visual, umbrella-only, and lands in one beat.
 LINE = (
-    "You only hold me when it rains, then leave me dripping in "
-    "the hallway, so I moved in with the coat rack: he holds me "
-    "all year."
+    "You left me upside down to dry like a dead bat; I woke up, "
+    "remembered I had wings, and flew."
 )
 
 assert 1 <= len(LINE) <= 280
