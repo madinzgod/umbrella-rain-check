@@ -2,13 +2,13 @@ import os
 
 # The Funniest One-Line Excuse Your Umbrella Gave for Vanishing
 # in the Rain.
-# v4, stronger premise: put the vanishing inside the rain
-# itself. The owner dismisses a downpour as drizzle and plans
-# to run; the umbrella simply obeys first. The twist is the
-# owner's own words coming back, quotable in two seconds.
+# v5, stronger premise: escalating concrete harm only an
+# umbrella in a crowd can do, then the blame flipped onto it.
+# Vanishing becomes fleeing the scene before the lawsuit,
+# which is a sharper motive than any complaint.
 LINE = (
-    "You stared at a downpour and said, 'It's only drizzle, "
-    "we'll run' — so I took your advice and ran first."
+    "You poked three strangers, nearly blinded a toddler, then "
+    "called me the clumsy one — I left before the lawsuit."
 )
 
 assert 1 <= len(LINE) <= 280
