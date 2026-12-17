@@ -2,13 +2,14 @@ import os
 
 # The Funniest One-Line Excuse Your Umbrella Gave for Vanishing
 # in the Rain.
-# v5, stronger premise: escalating concrete harm only an
-# umbrella in a crowd can do, then the blame flipped onto it.
-# Vanishing becomes fleeing the scene before the lawsuit,
-# which is a sharper motive than any complaint.
+# v6, strongest premise: the one creature that spends every
+# storm in the rain has never actually felt it. Vanishing is
+# not betrayal or flight, it is a first shower after a hundred
+# storms of keeping someone else dry. Sad, funny, and only an
+# umbrella could say it.
 LINE = (
-    "You poked three strangers, nearly blinded a toddler, then "
-    "called me the clumsy one — I left before the lawsuit."
+    "I've kept you dry through a hundred storms and never felt "
+    "rain myself, so I slipped out for my first shower."
 )
 
 assert 1 <= len(LINE) <= 280
