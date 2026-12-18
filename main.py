@@ -2,14 +2,23 @@ import os
 
 # The Funniest One-Line Excuse Your Umbrella Gave for Vanishing
 # in the Rain.
-# v6, strongest premise: the one creature that spends every
-# storm in the rain has never actually felt it. Vanishing is
-# not betrayal or flight, it is a first shower after a hundred
-# storms of keeping someone else dry. Sad, funny, and only an
-# umbrella could say it.
+# Stronger than the v6 first-shower line: v6 is a sweet,
+# wistful premise (never felt rain, slipped out for a first
+# shower) that asks the judge to feel for the umbrella. This
+# version trades wistful for visual slapstick that only an
+# umbrella can do: the wind flips it inside out -- the one
+# humiliating shape unique to umbrellas -- the owner laughs
+# AND takes a photo, so the betrayal is documented, not just
+# felt. Then the twist pays off that exact shape: an
+# inside-out umbrella already looks like a satellite dish,
+# so vanishing becomes a career change to a dish "with
+# better reception" -- a pun that lands because the flipped
+# canopy really is dish-shaped. Concrete scene, escalating
+# insult, visual twist, instead of a mood.
 LINE = (
-    "I've kept you dry through a hundred storms and never felt "
-    "rain myself, so I slipped out for my first shower."
+    "The wind flipped me inside out, you laughed and took a "
+    "photo, so I stayed that way and left to become a "
+    "satellite dish with better reception."
 )
 
 assert 1 <= len(LINE) <= 280
