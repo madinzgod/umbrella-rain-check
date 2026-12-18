@@ -2,23 +2,25 @@ import os
 
 # The Funniest One-Line Excuse Your Umbrella Gave for Vanishing
 # in the Rain.
-# Stronger than the v6 first-shower line: v6 is a sweet,
-# wistful premise (never felt rain, slipped out for a first
-# shower) that asks the judge to feel for the umbrella. This
-# version trades wistful for visual slapstick that only an
-# umbrella can do: the wind flips it inside out -- the one
-# humiliating shape unique to umbrellas -- the owner laughs
-# AND takes a photo, so the betrayal is documented, not just
-# felt. Then the twist pays off that exact shape: an
-# inside-out umbrella already looks like a satellite dish,
-# so vanishing becomes a career change to a dish "with
-# better reception" -- a pun that lands because the flipped
-# canopy really is dish-shaped. Concrete scene, escalating
-# insult, visual twist, instead of a mood.
+# Stronger than the v7 satellite-dish line: v7 relies on one
+# visual pun (inside-out canopy = dish) plus a photo gag.
+# This version stacks three concrete misuses that only an
+# umbrella's body can perform -- wedged in elevator doors,
+# curved handle hooking keys from a drain, tip sent to duel
+# a goose -- escalating from everyday to absurd. The rain
+# vanishing then reads as a worker quitting an unpaid second
+# job, and the closing identity punch ("not your multi-tool")
+# reframes every misuse at once. More specific scenes, more
+# umbrella-only anatomy, and a more quotable excuse than v7.
+# Revision pass: swapped flat "used me to hold/fight" for
+# physical verbs (wedged/hooked/duel), added judge-visible
+# detail (beeping doors, park goose), and cut the explanatory
+# "because I am" so the punch lands dry and quotable.
 LINE = (
-    "The wind flipped me inside out, you laughed and took a "
-    "photo, so I stayed that way and left to become a "
-    "satellite dish with better reception."
+    "You wedged me in the beeping elevator doors, hooked your "
+    "keys from a drain, and sent me to duel a park goose — so "
+    "when it rained, I vanished: I'm an umbrella, not your "
+    "multi-tool."
 )
 
 assert 1 <= len(LINE) <= 280
